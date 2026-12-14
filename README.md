@@ -41,11 +41,6 @@ The objective of this report was to visualize fraudulent transaction in the bank
 - I used the waffle chart in place of a pie or donut charts to display the distribution of fraud that got flagged by IP address.
 - For the metrics, I display total users, total transactions, total amount transferred, and fraud rate.
 
-
-## Data Limitation
-- The dataset had no data dictionary, making analysis a bit challenging 
-- The dataset had no claim amount, making it difficult to identify how much the company had lost to fraud.
-
 ## Data Source:
 - The data was downloaded from Kaggle
 
